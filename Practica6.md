@@ -52,6 +52,10 @@ En esta parte del algoritmo podemos distinguir dos partes:
 
 <img width="1143" height="540" alt="Ray_Casting_Tryout1" src="https://github.com/user-attachments/assets/d0ac7a21-44cb-45b4-89f4-4293047436e5" />
 
+
+<img width="1143" height="668" alt="Ray_Casting_Tryout2" src="https://github.com/user-attachments/assets/f1ee4c02-80f3-4174-b95a-8d989d8aeeaa" />
+
+
 ### 2.4 Modelo de movimiento
 
 Comparando las lecturas de la odometría se sacan los componentes de movimiento del robot descompuestos en:
@@ -107,6 +111,12 @@ Con todas las piezas anteriores, mi `AMCL` funciona en este órden tras haber in
 
 ## 3. Vídeo de ejecución
 
+El primer vídeo es de una ejecución normal y el segundo de una prueba movimiendo al robot a la mitad de una ejecución y viendo si es capaz de reubicarse solo:
+
+   [1. Vídeo ejecución normal](https://drive.google.com/file/d/1Cp4JKK9xYHkO1fFWnxP___FBBQc4Jx2h/view?usp=sharing)
+   
+   
+   [2. vídeo secuestro](https://drive.google.com/file/d/1HbhBkHblxK9MtjECNTcIGeLQe8YULlfL/view?usp=sharing)
 
 
 
