@@ -26,7 +26,7 @@ A la hora de la navegación, me he decantado por la `navegación por fronteras`,
 
 Para solucionar este problema, mientras que la construcción del mapa trabaja sobre el tamaño original que requiere la API de la práctica, el algoritmo de navegación usa un mapa de bloques, de resolución 10 veces menor (97 x 150). Esto que reduce la cantidad de celdas a analizar al buscar fronteras de 1.455.000 a 14.550 bloques.
 
-Los bloques se marcan como ocupados si más de 10 de sus celdas están ocupadas y como libre si hay más celdas libres que desconocidas. Luego, para detectar las fronteras, se buscan los bloques libres que tengan celdas desconocidas adyacentes. De las fronteras, se selecciona la más cercana al robot. 
+Los bloques se marcan como ocupados si más de 10 de sus celdas están ocupadas y como libre si hay más celdas libres que desconocidas. Luego, para detectar las fronteras, se buscan los bloques libres que tengan bloques desconocidos adyacentes. De las fronteras, se selecciona la más cercana al robot. 
 
 ### 2.2 Procesamiento del láser
 
@@ -41,7 +41,7 @@ En relación a esto último, se necesita un algoritmo que recorra todas las celd
 
 ### 2.3 Actualizaciones del mapa
 
-Tal como se ha visto en clase, las maneras más sencillas de implementar un gridmap probabilístico son usar logaritmos e implementar un mecanismo para evitar que la inercia probabilística sea excesiva. Por esto, el mapa que uso para actulizar las predicciones es logarítimico, capado entre -5 y 5 y solo se convierten a probabilidades a la hora de dibujar.
+Tal como se ha visto en clase, las maneras más sencillas de implementar un gridmap probabilístico son usar logaritmos e implementar un mecanismo para evitar que la inercia probabilística sea excesiva. Por esto, el mapa que uso para actulizar las predicciones es uno de tipo log-odds, capado entre -5 y 5 y solo se convierten a probabilidades a la hora de dibujar.
 
 Para actualizar el mapa, se usa como centro la posición del robot que proporciona la odometría y se recorren con Bresenham las celdas desde el robot hasta cada punto que haya procesado el láser. Todas esas celdas, menos la última, se marcan como libres. Solamente la última, la que depende de la variable `hit`, es la que se marcaría como ocupada si se diera el caso. Para actualizar esta última celda, he usado una actualización en área (3x3), porque tenía problemas a la hora de distinguir los obstáculos sin ella. 
 
