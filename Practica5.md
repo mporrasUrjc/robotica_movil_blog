@@ -1,17 +1,16 @@
 # Práctica 5: Robot que se construye un mapa (de rejilla y probabilístico) en un almacen industrial
 
-## Índice
 
 ## Índice
 
 1. [Objetivos de la práctica](#1-objetivos-de-la-práctica)
 2. [Desarrollo de la práctica](#2-desarrollo-de-la-práctica)
 
-   2.1. [Algoritmo de navegación](#21-algoritmo-de-navegación)
+   - [2.1. Algoritmo de navegación](#21-algoritmo-de-navegación)
 
-   2.2. [Procesamiento del láser](#22-procesamiento-del-láser)
+   - [2.2. Procesamiento del láser](#22-procesamiento-del-láser)
 
-   2.3. [Actualizaciones del mapa](#23-actualizaciones-del-mapa)
+   - [2.3. Actualizaciones del mapa](#23-actualizaciones-del-mapa)
 
 3. [Vídeos demostración](#3-vídeos-demostración)
 
